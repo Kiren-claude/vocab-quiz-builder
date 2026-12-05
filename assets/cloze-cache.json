@@ -1,0 +1,1917 @@
+{
+  "accurate": {
+    "items": [
+      [
+        "He answered ___ every time.",
+        "accurately",
+        "accurate"
+      ]
+    ],
+    "forms": [
+      [
+        "形容词",
+        "accurate"
+      ],
+      [
+        "名词",
+        "accuracy"
+      ],
+      [
+        "副词",
+        "accurately"
+      ],
+      [
+        "复数",
+        "inaccuracy"
+      ]
+    ]
+  },
+  "admit": {
+    "items": [
+      [
+        "He ___ breaking the window.",
+        "admitted",
+        "admit"
+      ]
+    ],
+    "forms": [
+      [
+        "动词",
+        "admit"
+      ],
+      [
+        "名词",
+        "admission"
+      ],
+      [
+        "过去式",
+        "admitted"
+      ],
+      [
+        "复数",
+        "admits"
+      ]
+    ]
+  },
+  "apply": {
+    "items": [
+      [
+        "His ___ was accepted.",
+        "application",
+        "apply"
+      ]
+    ],
+    "forms": [
+      [
+        "动词",
+        "apply"
+      ],
+      [
+        "名词",
+        "application"
+      ],
+      [
+        "过去式",
+        "applied"
+      ],
+      [
+        "复数",
+        "applies"
+      ]
+    ]
+  },
+  "artificial": {
+    "items": [
+      [
+        "The lake is ___ made.",
+        "artificially",
+        "artificial"
+      ]
+    ],
+    "forms": [
+      [
+        "形容词",
+        "artificial"
+      ],
+      [
+        "副词",
+        "artificially"
+      ],
+      [
+        "复数",
+        "artificialness"
+      ],
+      [
+        "名词",
+        "artificiality"
+      ]
+    ]
+  },
+  "assign": {
+    "items": [
+      [
+        "The teacher ___ us a new task.",
+        "assigned",
+        "assign"
+      ]
+    ],
+    "forms": [
+      [
+        "动词",
+        "assign"
+      ],
+      [
+        "名词",
+        "assignment"
+      ],
+      [
+        "过去式",
+        "assigned"
+      ],
+      [
+        "复数",
+        "assigns"
+      ]
+    ]
+  },
+  "available": {
+    "items": [
+      [
+        "The ___ of the tickets is limited.",
+        "availability",
+        "available"
+      ]
+    ],
+    "forms": [
+      [
+        "形容词",
+        "available"
+      ],
+      [
+        "名词",
+        "availability"
+      ],
+      [
+        "副词",
+        "availabilities"
+      ],
+      [
+        "复数",
+        "avail"
+      ]
+    ]
+  },
+  "behave": {
+    "items": [
+      [
+        "His ___ in class improved.",
+        "behavior",
+        "behave"
+      ]
+    ],
+    "forms": [
+      [
+        "动词",
+        "behave"
+      ],
+      [
+        "名词",
+        "behavior"
+      ],
+      [
+        "形容词",
+        "behavioral"
+      ],
+      [
+        "过去式",
+        "behaved"
+      ]
+    ]
+  },
+  "bury": {
+    "items": [
+      [
+        "They ___ the treasure under the tree.",
+        "buried",
+        "bury"
+      ]
+    ],
+    "forms": [
+      [
+        "动词",
+        "bury"
+      ],
+      [
+        "名词",
+        "burial"
+      ],
+      [
+        "形容词",
+        "buried"
+      ],
+      [
+        "复数",
+        "buries"
+      ]
+    ]
+  },
+  "challenge": {
+    "items": [
+      [
+        "He ___ my idea in the meeting.",
+        "challenged",
+        "challenge"
+      ]
+    ],
+    "forms": [
+      [
+        "名词",
+        "challenge"
+      ],
+      [
+        "形容词",
+        "challenging"
+      ],
+      [
+        "过去式",
+        "challenged"
+      ],
+      [
+        "复数",
+        "challenges"
+      ]
+    ]
+  },
+  "chemical": {
+    "items": [
+      [
+        "The factory uses ___ materials.",
+        "chemical",
+        "chemistry"
+      ]
+    ],
+    "forms": [
+      [
+        "名词",
+        "chemical"
+      ],
+      [
+        "副词",
+        "chemically"
+      ],
+      [
+        "未知",
+        "chemistry"
+      ],
+      [
+        "复数",
+        "chemicals"
+      ]
+    ]
+  },
+  "combination": {
+    "items": [
+      [
+        "She ___ the two colors.",
+        "combined",
+        "combine"
+      ]
+    ],
+    "forms": [
+      [
+        "名词",
+        "combination"
+      ],
+      [
+        "动词",
+        "combine"
+      ],
+      [
+        "过去式",
+        "combined"
+      ],
+      [
+        "复数",
+        "combinations"
+      ]
+    ]
+  },
+  "comfort": {
+    "items": [
+      [
+        "She ___ the crying child.",
+        "comforted",
+        "comfort"
+      ]
+    ],
+    "forms": [
+      [
+        "名词",
+        "comfort"
+      ],
+      [
+        "形容词",
+        "comfortable"
+      ],
+      [
+        "副词",
+        "comfortably"
+      ],
+      [
+        "过去式",
+        "comforted"
+      ],
+      [
+        "复数",
+        "comforts"
+      ]
+    ]
+  },
+  "concentrate": {
+    "items": [
+      [
+        "Noise makes ___ difficult.",
+        "concentration",
+        "concentrate"
+      ]
+    ],
+    "forms": [
+      [
+        "动词",
+        "concentrate"
+      ],
+      [
+        "名词",
+        "concentration"
+      ],
+      [
+        "形容词",
+        "concentrated"
+      ],
+      [
+        "复数",
+        "concentrates"
+      ]
+    ]
+  },
+  "confirm": {
+    "items": [
+      [
+        "Please ___ your booking by email.",
+        "confirm",
+        "confirmation"
+      ]
+    ],
+    "forms": [
+      [
+        "动词",
+        "confirm"
+      ],
+      [
+        "名词",
+        "confirmation"
+      ],
+      [
+        "形容词",
+        "confirmed"
+      ],
+      [
+        "复数",
+        "confirms"
+      ]
+    ]
+  },
+  "container": {
+    "items": [
+      [
+        "Put the rice in a ___.",
+        "container",
+        "contain"
+      ]
+    ],
+    "forms": [
+      [
+        "名词",
+        "container"
+      ],
+      [
+        "动词",
+        "contain"
+      ],
+      [
+        "复数",
+        "containers"
+      ],
+      [
+        "复数",
+        "contains"
+      ]
+    ]
+  },
+  "cooperate": {
+    "items": [
+      [
+        "The project needs close ___.",
+        "cooperation",
+        "cooperate"
+      ]
+    ],
+    "forms": [
+      [
+        "动词",
+        "cooperate"
+      ],
+      [
+        "名词",
+        "cooperation"
+      ],
+      [
+        "形容词",
+        "cooperative"
+      ],
+      [
+        "过去式",
+        "cooperated"
+      ]
+    ]
+  },
+  "critical": {
+    "items": [
+      [
+        "His ___ made her sad.",
+        "criticism",
+        "critical"
+      ]
+    ],
+    "forms": [
+      [
+        "形容词",
+        "critical"
+      ],
+      [
+        "动词",
+        "criticize"
+      ],
+      [
+        "未知",
+        "criticism"
+      ],
+      [
+        "副词",
+        "critically"
+      ]
+    ]
+  },
+  "debate": {
+    "items": [
+      [
+        "They ___ the plan for two hours.",
+        "debated",
+        "debate"
+      ]
+    ],
+    "forms": [
+      [
+        "名词",
+        "debate"
+      ],
+      [
+        "形容词",
+        "debatable"
+      ],
+      [
+        "过去式",
+        "debated"
+      ],
+      [
+        "复数",
+        "debates"
+      ]
+    ]
+  },
+  "deliver": {
+    "items": [
+      [
+        "The postman ___ the letter this morning.",
+        "delivered",
+        "deliver"
+      ]
+    ],
+    "forms": [
+      [
+        "动词",
+        "deliver"
+      ],
+      [
+        "名词",
+        "delivery"
+      ],
+      [
+        "过去式",
+        "delivered"
+      ],
+      [
+        "复数",
+        "delivers"
+      ]
+    ]
+  },
+  "description": {
+    "items": [
+      [
+        "The ___ of the place was vivid.",
+        "description",
+        "describe"
+      ]
+    ],
+    "forms": [
+      [
+        "名词",
+        "description"
+      ],
+      [
+        "动词",
+        "describe"
+      ],
+      [
+        "形容词",
+        "descriptive"
+      ],
+      [
+        "复数",
+        "descriptions"
+      ]
+    ]
+  },
+  "detect": {
+    "items": [
+      [
+        "The ___ of the virus took two days.",
+        "detection",
+        "detect"
+      ]
+    ],
+    "forms": [
+      [
+        "动词",
+        "detect"
+      ],
+      [
+        "名词",
+        "detection"
+      ],
+      [
+        "名词",
+        "detector"
+      ],
+      [
+        "形容词",
+        "detectable"
+      ],
+      [
+        "过去式",
+        "detected"
+      ]
+    ]
+  },
+  "distance": {
+    "items": [
+      [
+        "The town is ___ from here.",
+        "distant",
+        "distance"
+      ]
+    ],
+    "forms": [
+      [
+        "名词",
+        "distance"
+      ],
+      [
+        "复数",
+        "distances"
+      ],
+      [
+        "未知",
+        "distant"
+      ],
+      [
+        "副词",
+        "distantly"
+      ]
+    ]
+  },
+  "distinct": {
+    "items": [
+      [
+        "The two ideas are ___ different.",
+        "distinctly",
+        "distinct"
+      ]
+    ],
+    "forms": [
+      [
+        "形容词",
+        "distinct"
+      ],
+      [
+        "副词",
+        "distinctly"
+      ],
+      [
+        "复数",
+        "distinctness"
+      ],
+      [
+        "形容词",
+        "distinctive"
+      ]
+    ]
+  },
+  "enthusiastic": {
+    "items": [
+      [
+        "She talked ___ about music.",
+        "enthusiastically",
+        "enthusiastic"
+      ]
+    ],
+    "forms": [
+      [
+        "形容词",
+        "enthusiastic"
+      ],
+      [
+        "名词",
+        "enthusiasm"
+      ],
+      [
+        "副词",
+        "enthusiastically"
+      ],
+      [
+        "形容词",
+        "enthusiast"
+      ]
+    ]
+  },
+  "escape": {
+    "items": [
+      [
+        "The bird ___ from the cage.",
+        "escaped",
+        "escape"
+      ]
+    ],
+    "forms": [
+      [
+        "动词",
+        "escape"
+      ],
+      [
+        "形容词",
+        "escaped"
+      ],
+      [
+        "复数",
+        "escapes"
+      ],
+      [
+        "名词",
+        "escaping"
+      ]
+    ]
+  },
+  "evaluate": {
+    "items": [
+      [
+        "The teacher gave a fair ___ of our work.",
+        "evaluation",
+        "evaluate"
+      ]
+    ],
+    "forms": [
+      [
+        "动词",
+        "evaluate"
+      ],
+      [
+        "名词",
+        "evaluation"
+      ],
+      [
+        "过去式",
+        "evaluated"
+      ],
+      [
+        "复数",
+        "evaluates"
+      ]
+    ]
+  },
+  "evolution": {
+    "items": [
+      [
+        "The ___ of language is slow.",
+        "evolution",
+        "evolve"
+      ]
+    ],
+    "forms": [
+      [
+        "名词",
+        "evolution"
+      ],
+      [
+        "动词",
+        "evolve"
+      ],
+      [
+        "形容词",
+        "evolutionary"
+      ],
+      [
+        "复数",
+        "evolutions"
+      ]
+    ]
+  },
+  "financial": {
+    "items": [
+      [
+        "The project is ___ supported.",
+        "financially",
+        "financial"
+      ]
+    ],
+    "forms": [
+      [
+        "形容词",
+        "financial"
+      ],
+      [
+        "名词",
+        "finance"
+      ],
+      [
+        "副词",
+        "financially"
+      ],
+      [
+        "动词",
+        "financing"
+      ]
+    ]
+  },
+  "flexible": {
+    "items": [
+      [
+        "The schedule can be ___ changed.",
+        "flexibly",
+        "flexible"
+      ]
+    ],
+    "forms": [
+      [
+        "形容词",
+        "flexible"
+      ],
+      [
+        "名词",
+        "flexibility"
+      ],
+      [
+        "副词",
+        "flexibly"
+      ],
+      [
+        "复数",
+        "flexed"
+      ]
+    ]
+  },
+  "fortunately": {
+    "items": [
+      [
+        "The team was ___ able to finish on time.",
+        "fortunately",
+        "fortunate"
+      ]
+    ],
+    "forms": [
+      [
+        "副词",
+        "fortunately"
+      ],
+      [
+        "名词",
+        "fortune"
+      ],
+      [
+        "未知",
+        "fortunate"
+      ],
+      [
+        "复数",
+        "fortunes"
+      ]
+    ]
+  },
+  "fundamental": {
+    "items": [
+      [
+        "Reading is ___ important.",
+        "fundamentally",
+        "fundamental"
+      ]
+    ],
+    "forms": [
+      [
+        "形容词",
+        "fundamental"
+      ],
+      [
+        "副词",
+        "fundamentally"
+      ],
+      [
+        "复数",
+        "fundamentals"
+      ],
+      [
+        "复数",
+        "fundamentality"
+      ]
+    ]
+  },
+  "genuine": {
+    "items": [
+      [
+        "He was ___ sorry.",
+        "genuinely",
+        "genuine"
+      ]
+    ],
+    "forms": [
+      [
+        "形容词",
+        "genuine"
+      ],
+      [
+        "副词",
+        "genuinely"
+      ],
+      [
+        "名词",
+        "genuineness"
+      ]
+    ]
+  },
+  "harmony": {
+    "items": [
+      [
+        "They live in ___ with nature.",
+        "harmony",
+        "harmony"
+      ]
+    ],
+    "forms": [
+      [
+        "名词",
+        "harmony"
+      ],
+      [
+        "复数",
+        "harmonies"
+      ],
+      [
+        "形容词",
+        "harmonious"
+      ],
+      [
+        "副词",
+        "harmoniously"
+      ]
+    ]
+  },
+  "immediately": {
+    "items": [
+      [
+        "He left ___.",
+        "immediately",
+        "immediate"
+      ],
+      [
+        "Please answer ___.",
+        "immediately",
+        "immediate"
+      ]
+    ],
+    "forms": [
+      [
+        "副词",
+        "immediately"
+      ],
+      [
+        "形容词",
+        "immediate"
+      ],
+      [
+        "名词",
+        "immediateness"
+      ],
+      [
+        "名词",
+        "immediacy"
+      ]
+    ]
+  },
+  "impress": {
+    "items": [
+      [
+        "Her speech ___ us deeply.",
+        "impressed",
+        "impress"
+      ]
+    ],
+    "forms": [
+      [
+        "动词",
+        "impress"
+      ],
+      [
+        "名词",
+        "impression"
+      ],
+      [
+        "形容词",
+        "impressive"
+      ],
+      [
+        "过去式",
+        "impressed"
+      ]
+    ]
+  },
+  "impression": {
+    "items": [
+      [
+        "She made a good ___ on us.",
+        "impression",
+        "impress"
+      ]
+    ],
+    "forms": [
+      [
+        "名词",
+        "impression"
+      ],
+      [
+        "动词",
+        "impress"
+      ],
+      [
+        "形容词",
+        "impressive"
+      ],
+      [
+        "复数",
+        "impressions"
+      ]
+    ]
+  },
+  "improve": {
+    "items": [
+      [
+        "His English has ___ a lot.",
+        "improved",
+        "improve"
+      ]
+    ],
+    "forms": [
+      [
+        "动词",
+        "improve"
+      ],
+      [
+        "名词",
+        "improvement"
+      ],
+      [
+        "形容词",
+        "improved"
+      ],
+      [
+        "复数",
+        "improves"
+      ]
+    ]
+  },
+  "inspire": {
+    "items": [
+      [
+        "Her speech ___ us to try again last week.",
+        "inspired",
+        "inspire"
+      ]
+    ],
+    "forms": [
+      [
+        "动词",
+        "inspire"
+      ],
+      [
+        "名词",
+        "inspiration"
+      ],
+      [
+        "形容词",
+        "inspiring"
+      ],
+      [
+        "过去式",
+        "inspired"
+      ]
+    ]
+  },
+  "intense": {
+    "items": [
+      [
+        "The sun shone ___.",
+        "intensely",
+        "intense"
+      ]
+    ],
+    "forms": [
+      [
+        "形容词",
+        "intense"
+      ],
+      [
+        "名词",
+        "intensity"
+      ],
+      [
+        "副词",
+        "intensely"
+      ],
+      [
+        "动词",
+        "intensify"
+      ]
+    ]
+  },
+  "legal": {
+    "items": [
+      [
+        "The contract is ___ binding.",
+        "legally",
+        "legal"
+      ]
+    ],
+    "forms": [
+      [
+        "形容词",
+        "legal"
+      ],
+      [
+        "副词",
+        "legally"
+      ],
+      [
+        "动词",
+        "legalize"
+      ],
+      [
+        "名词",
+        "legality"
+      ]
+    ]
+  },
+  "location": {
+    "items": [
+      [
+        "The ___ of the school is convenient.",
+        "location",
+        "locate"
+      ]
+    ],
+    "forms": [
+      [
+        "名词",
+        "location"
+      ],
+      [
+        "动词",
+        "locate"
+      ],
+      [
+        "形容词",
+        "local"
+      ],
+      [
+        "复数",
+        "locations"
+      ]
+    ]
+  },
+  "major": {
+    "items": [
+      [
+        "The ___ of students agreed.",
+        "majority",
+        "major"
+      ]
+    ],
+    "forms": [
+      [
+        "形容词",
+        "major"
+      ],
+      [
+        "名词",
+        "majority"
+      ],
+      [
+        "过去式",
+        "majored"
+      ],
+      [
+        "复数",
+        "majors"
+      ]
+    ]
+  },
+  "measure": {
+    "items": [
+      [
+        "We ___ the length of the room.",
+        "measured",
+        "measure"
+      ]
+    ],
+    "forms": [
+      [
+        "名词",
+        "measure"
+      ],
+      [
+        "形容词",
+        "measurable"
+      ],
+      [
+        "过去式",
+        "measured"
+      ],
+      [
+        "复数",
+        "measures"
+      ]
+    ]
+  },
+  "official": {
+    "items": [
+      [
+        "The event was ___ opened.",
+        "officially",
+        "official"
+      ]
+    ],
+    "forms": [
+      [
+        "形容词",
+        "official"
+      ],
+      [
+        "副词",
+        "officially"
+      ],
+      [
+        "复数",
+        "officials"
+      ],
+      [
+        "名词",
+        "officer"
+      ]
+    ]
+  },
+  "participate": {
+    "items": [
+      [
+        "Class ___ is part of the grade.",
+        "participation",
+        "participate"
+      ]
+    ],
+    "forms": [
+      [
+        "动词",
+        "participate"
+      ],
+      [
+        "名词",
+        "participation"
+      ],
+      [
+        "名词",
+        "participant"
+      ],
+      [
+        "过去式",
+        "participated"
+      ]
+    ]
+  },
+  "perform": {
+    "items": [
+      [
+        "They will ___ on stage tonight.",
+        "perform",
+        "performance"
+      ]
+    ],
+    "forms": [
+      [
+        "动词",
+        "perform"
+      ],
+      [
+        "名词",
+        "performance"
+      ],
+      [
+        "名词",
+        "performer"
+      ],
+      [
+        "过去式",
+        "performed"
+      ]
+    ]
+  },
+  "poetry": {
+    "items": [
+      [
+        "He writes ___ in his free time.",
+        "poetry",
+        "poet"
+      ]
+    ],
+    "forms": [
+      [
+        "名词",
+        "poetry"
+      ],
+      [
+        "形容词",
+        "poetic"
+      ],
+      [
+        "未知",
+        "poet"
+      ],
+      [
+        "复数",
+        "poets"
+      ]
+    ]
+  },
+  "potential": {
+    "items": [
+      [
+        "The idea is ___ useful.",
+        "potentially",
+        "potential"
+      ]
+    ],
+    "forms": [
+      [
+        "形容词",
+        "potential"
+      ],
+      [
+        "副词",
+        "potentially"
+      ],
+      [
+        "复数",
+        "potentials"
+      ],
+      [
+        "复数",
+        "potentiality"
+      ]
+    ]
+  },
+  "practical": {
+    "items": [
+      [
+        "The plan is ___ impossible.",
+        "practically",
+        "practical"
+      ]
+    ],
+    "forms": [
+      [
+        "形容词",
+        "practical"
+      ],
+      [
+        "名词",
+        "practice"
+      ],
+      [
+        "副词",
+        "practically"
+      ],
+      [
+        "名词",
+        "practicality"
+      ]
+    ]
+  },
+  "prediction": {
+    "items": [
+      [
+        "His ___ came true.",
+        "prediction",
+        "predict"
+      ]
+    ],
+    "forms": [
+      [
+        "名词",
+        "prediction"
+      ],
+      [
+        "动词",
+        "predict"
+      ],
+      [
+        "形容词",
+        "predictable"
+      ],
+      [
+        "复数",
+        "predictions"
+      ]
+    ]
+  },
+  "prevent": {
+    "items": [
+      [
+        "Good habits can ___ illness.",
+        "prevent",
+        "prevention"
+      ]
+    ],
+    "forms": [
+      [
+        "动词",
+        "prevent"
+      ],
+      [
+        "名词",
+        "prevention"
+      ],
+      [
+        "形容词",
+        "preventive"
+      ],
+      [
+        "形容词",
+        "preventable"
+      ],
+      [
+        "过去式",
+        "prevented"
+      ]
+    ]
+  },
+  "promote": {
+    "items": [
+      [
+        "She got a ___ last month.",
+        "promotion",
+        "promote"
+      ]
+    ],
+    "forms": [
+      [
+        "动词",
+        "promote"
+      ],
+      [
+        "名词",
+        "promotion"
+      ],
+      [
+        "名词",
+        "promoter"
+      ],
+      [
+        "过去式",
+        "promoted"
+      ]
+    ]
+  },
+  "qualification": {
+    "items": [
+      [
+        "She ___ for the final last year.",
+        "qualified",
+        "qualify"
+      ]
+    ],
+    "forms": [
+      [
+        "名词",
+        "qualification"
+      ],
+      [
+        "动词",
+        "qualify"
+      ],
+      [
+        "形容词",
+        "qualified"
+      ],
+      [
+        "复数",
+        "qualifications"
+      ]
+    ]
+  },
+  "reaction": {
+    "items": [
+      [
+        "His ___ was quick and angry.",
+        "reaction",
+        "react"
+      ]
+    ],
+    "forms": [
+      [
+        "名词",
+        "reaction"
+      ],
+      [
+        "动词",
+        "react"
+      ],
+      [
+        "形容词",
+        "reactive"
+      ],
+      [
+        "复数",
+        "reactions"
+      ]
+    ]
+  },
+  "recognize": {
+    "items": [
+      [
+        "I did not ___ him at first.",
+        "recognize",
+        "recognition"
+      ]
+    ],
+    "forms": [
+      [
+        "动词",
+        "recognize"
+      ],
+      [
+        "名词",
+        "recognition"
+      ],
+      [
+        "形容词",
+        "recognizable"
+      ],
+      [
+        "过去式",
+        "recognized"
+      ]
+    ]
+  },
+  "recycle": {
+    "items": [
+      [
+        "We should ___ paper and glass.",
+        "recycle",
+        "recycling"
+      ]
+    ],
+    "forms": [
+      [
+        "名词",
+        "recycle"
+      ],
+      [
+        "形容词",
+        "recyclable"
+      ],
+      [
+        "现在分词",
+        "recycling"
+      ],
+      [
+        "过去式",
+        "recycled"
+      ]
+    ]
+  },
+  "reliable": {
+    "items": [
+      [
+        "She is a ___ witness.",
+        "reliable",
+        "reliable"
+      ]
+    ],
+    "forms": [
+      [
+        "形容词",
+        "reliable"
+      ],
+      [
+        "名词",
+        "reliability"
+      ],
+      [
+        "副词",
+        "reliably"
+      ],
+      [
+        "名词",
+        "relied"
+      ]
+    ]
+  },
+  "remove": {
+    "items": [
+      [
+        "Please ___ your shoes.",
+        "remove",
+        "removal"
+      ]
+    ],
+    "forms": [
+      [
+        "动词",
+        "remove"
+      ],
+      [
+        "名词",
+        "removal"
+      ],
+      [
+        "形容词",
+        "removable"
+      ],
+      [
+        "过去式",
+        "removed"
+      ],
+      [
+        "复数",
+        "removes"
+      ]
+    ]
+  },
+  "respond": {
+    "items": [
+      [
+        "He gave no ___ to my question.",
+        "response",
+        "respond"
+      ]
+    ],
+    "forms": [
+      [
+        "动词",
+        "respond"
+      ],
+      [
+        "名词",
+        "response"
+      ],
+      [
+        "形容词",
+        "responsive"
+      ],
+      [
+        "过去式",
+        "responded"
+      ],
+      [
+        "复数",
+        "responds"
+      ]
+    ]
+  },
+  "responsibility": {
+    "items": [
+      [
+        "It is our ___ to protect the environment.",
+        "responsibility",
+        "responsible"
+      ]
+    ],
+    "forms": [
+      [
+        "名词",
+        "responsibility"
+      ],
+      [
+        "形容词",
+        "responsible"
+      ],
+      [
+        "复数",
+        "responsibilities"
+      ],
+      [
+        "副词",
+        "responsibly"
+      ]
+    ]
+  },
+  "rude": {
+    "items": [
+      [
+        "He spoke ___ to the guest.",
+        "rudely",
+        "rude"
+      ]
+    ],
+    "forms": [
+      [
+        "形容词",
+        "rude"
+      ],
+      [
+        "名词",
+        "rudeness"
+      ],
+      [
+        "副词",
+        "rudely"
+      ],
+      [
+        "形容词",
+        "ruder"
+      ]
+    ]
+  },
+  "seize": {
+    "items": [
+      [
+        "The police ___ the goods.",
+        "seized",
+        "seize"
+      ]
+    ],
+    "forms": [
+      [
+        "动词",
+        "seize"
+      ],
+      [
+        "名词",
+        "seizure"
+      ],
+      [
+        "过去式",
+        "seized"
+      ],
+      [
+        "复数",
+        "seizes"
+      ]
+    ]
+  },
+  "select": {
+    "items": [
+      [
+        "The coach ___ five players last week.",
+        "selected",
+        "select"
+      ]
+    ],
+    "forms": [
+      [
+        "动词",
+        "select"
+      ],
+      [
+        "名词",
+        "selection"
+      ],
+      [
+        "形容词",
+        "selective"
+      ],
+      [
+        "过去式",
+        "selected"
+      ],
+      [
+        "复数",
+        "selects"
+      ]
+    ]
+  },
+  "striking": {
+    "items": [
+      [
+        "The two houses are ___ different.",
+        "strikingly",
+        "striking"
+      ]
+    ],
+    "forms": [
+      [
+        "形容词",
+        "striking"
+      ],
+      [
+        "动词",
+        "strike"
+      ],
+      [
+        "副词",
+        "strikingly"
+      ],
+      [
+        "复数",
+        "strikes"
+      ]
+    ]
+  },
+  "subscribe": {
+    "items": [
+      [
+        "My ___ ends next month.",
+        "subscription",
+        "subscribe"
+      ]
+    ],
+    "forms": [
+      [
+        "动词",
+        "subscribe"
+      ],
+      [
+        "名词",
+        "subscription"
+      ],
+      [
+        "过去式",
+        "subscribed"
+      ],
+      [
+        "复数",
+        "subscribes"
+      ]
+    ]
+  },
+  "survival": {
+    "items": [
+      [
+        "The ___ of the species is uncertain.",
+        "survival",
+        "survive"
+      ]
+    ],
+    "forms": [
+      [
+        "名词",
+        "survival"
+      ],
+      [
+        "动词",
+        "survive"
+      ],
+      [
+        "复数",
+        "survivals"
+      ],
+      [
+        "复数",
+        "survives"
+      ]
+    ]
+  },
+  "survive": {
+    "items": [
+      [
+        "Only two people ___ the crash.",
+        "survived",
+        "survive"
+      ]
+    ],
+    "forms": [
+      [
+        "动词",
+        "survive"
+      ],
+      [
+        "过去式",
+        "survived"
+      ],
+      [
+        "名词",
+        "survival"
+      ],
+      [
+        "名词",
+        "survivor"
+      ]
+    ]
+  },
+  "threaten": {
+    "items": [
+      [
+        "The storm may ___ the village.",
+        "threaten",
+        "threat"
+      ]
+    ],
+    "forms": [
+      [
+        "动词",
+        "threaten"
+      ],
+      [
+        "名词",
+        "threat"
+      ],
+      [
+        "形容词",
+        "threatening"
+      ],
+      [
+        "过去式",
+        "threatened"
+      ]
+    ]
+  },
+  "visual": {
+    "items": [
+      [
+        "The story is ___ told.",
+        "visually",
+        "visual"
+      ]
+    ],
+    "forms": [
+      [
+        "形容词",
+        "visual"
+      ],
+      [
+        "名词",
+        "vision"
+      ],
+      [
+        "动词",
+        "visualize"
+      ],
+      [
+        "副词",
+        "visually"
+      ]
+    ]
+  },
+  "wander": {
+    "items": [
+      [
+        "He ___ through the forest.",
+        "wandered",
+        "wander"
+      ]
+    ],
+    "forms": [
+      [
+        "动词",
+        "wander"
+      ],
+      [
+        "过去式",
+        "wandered"
+      ],
+      [
+        "名词",
+        "wanderer"
+      ],
+      [
+        "复数",
+        "wanders"
+      ]
+    ]
+  }
+}

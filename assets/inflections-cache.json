@@ -20438,5 +20438,2097 @@
       "word": "zoned",
       "cn": ""
     }
+  ],
+  "accurate": [
+    {
+      "type": "名词",
+      "word": "accuracy",
+      "cn": "准确性；精确度"
+    },
+    {
+      "type": "副词",
+      "word": "accurately",
+      "cn": "准确地"
+    }
+  ],
+  "addicted": [
+    {
+      "type": "名词",
+      "word": "addiction",
+      "cn": "上瘾；沉溺"
+    },
+    {
+      "type": "形容词",
+      "word": "addictive",
+      "cn": "使人上瘾的"
+    }
+  ],
+  "adjustment": [
+    {
+      "type": "动词",
+      "word": "adjust",
+      "cn": "调整；适应"
+    },
+    {
+      "type": "形容词",
+      "word": "adjustable",
+      "cn": "可调节的"
+    }
+  ],
+  "advanced": [
+    {
+      "type": "动词",
+      "word": "advance",
+      "cn": "前进；促进"
+    },
+    {
+      "type": "名词",
+      "word": "advancement",
+      "cn": "进步；提升"
+    }
+  ],
+  "aggressive": [
+    {
+      "type": "名词",
+      "word": "aggression",
+      "cn": "侵略；进攻"
+    },
+    {
+      "type": "副词",
+      "word": "aggressively",
+      "cn": "好斗地；咄咄逼人地"
+    }
+  ],
+  "appear": [
+    {
+      "type": "名词",
+      "word": "appearance",
+      "cn": "出现；外貌"
+    }
+  ],
+  "appreciation": [
+    {
+      "type": "动词",
+      "word": "appreciate",
+      "cn": "欣赏；感激"
+    },
+    {
+      "type": "形容词",
+      "word": "appreciative",
+      "cn": "感激的；有鉴赏力的"
+    }
+  ],
+  "assistance": [
+    {
+      "type": "动词",
+      "word": "assist",
+      "cn": "帮助；协助"
+    },
+    {
+      "type": "名词",
+      "word": "assistant",
+      "cn": "助手；助理"
+    },
+    {
+      "type": "形容词",
+      "word": "assistant",
+      "cn": "助理的"
+    }
+  ],
+  "associate": [
+    {
+      "type": "名词",
+      "word": "association",
+      "cn": "协会；联系；关联"
+    }
+  ],
+  "attractive": [
+    {
+      "type": "动词",
+      "word": "attract",
+      "cn": "吸引"
+    },
+    {
+      "type": "名词",
+      "word": "attraction",
+      "cn": "吸引力；吸引人的事物"
+    },
+    {
+      "type": "副词",
+      "word": "attractively",
+      "cn": "迷人地；有吸引力地"
+    }
+  ],
+  "bored": [
+    {
+      "type": "名词",
+      "word": "boredom",
+      "cn": "厌倦；无聊"
+    },
+    {
+      "type": "形容词",
+      "word": "boring",
+      "cn": "令人厌烦的；无聊的"
+    }
+  ],
+  "classify": [
+    {
+      "type": "名词",
+      "word": "classification",
+      "cn": "分类；归类"
+    },
+    {
+      "type": "形容词",
+      "word": "classified",
+      "cn": "分类的；机密的"
+    }
+  ],
+  "communication": [
+    {
+      "type": "动词",
+      "word": "communicate",
+      "cn": "交流；沟通"
+    },
+    {
+      "type": "形容词",
+      "word": "communicative",
+      "cn": "健谈的；善于交流的"
+    }
+  ],
+  "competition": [
+    {
+      "type": "动词",
+      "word": "compete",
+      "cn": "竞争；比赛"
+    },
+    {
+      "type": "名词",
+      "word": "competitor",
+      "cn": "竞争者；对手"
+    },
+    {
+      "type": "形容词",
+      "word": "competitive",
+      "cn": "竞争的；有竞争力的"
+    }
+  ],
+  "connect": [
+    {
+      "type": "名词",
+      "word": "connection",
+      "cn": "联系；连接；关系"
+    },
+    {
+      "type": "形容词",
+      "word": "connected",
+      "cn": "相连的；有联系的"
+    }
+  ],
+  "confident": [
+    {
+      "type": "名词",
+      "word": "confidence",
+      "cn": "信心；信任"
+    },
+    {
+      "type": "副词",
+      "word": "confidently",
+      "cn": "自信地"
+    }
+  ],
+  "comfortable": [
+    {
+      "type": "名词",
+      "word": "comfort",
+      "cn": "舒适；安慰"
+    },
+    {
+      "type": "副词",
+      "word": "comfortably",
+      "cn": "舒适地；自在地"
+    }
+  ],
+  "correction": [
+    {
+      "type": "形容词",
+      "word": "correct",
+      "cn": "正确的"
+    },
+    {
+      "type": "动词",
+      "word": "correct",
+      "cn": "纠正；改正"
+    },
+    {
+      "type": "副词",
+      "word": "correctly",
+      "cn": "正确地"
+    }
+  ],
+  "create": [
+    {
+      "type": "名词",
+      "word": "creation",
+      "cn": "创造；作品"
+    },
+    {
+      "type": "形容词",
+      "word": "creative",
+      "cn": "有创造力的"
+    },
+    {
+      "type": "名词",
+      "word": "creativity",
+      "cn": "创造力"
+    },
+    {
+      "type": "名词",
+      "word": "creator",
+      "cn": "创造者；创作者"
+    }
+  ],
+  "cruel": [
+    {
+      "type": "名词",
+      "word": "cruelty",
+      "cn": "残忍；残酷"
+    },
+    {
+      "type": "副词",
+      "word": "cruelly",
+      "cn": "残忍地"
+    }
+  ],
+  "culture": [
+    {
+      "type": "形容词",
+      "word": "cultural",
+      "cn": "文化的"
+    },
+    {
+      "type": "副词",
+      "word": "culturally",
+      "cn": "文化上；从文化角度"
+    }
+  ],
+  "decoration": [
+    {
+      "type": "动词",
+      "word": "decorate",
+      "cn": "装饰；布置"
+    },
+    {
+      "type": "形容词",
+      "word": "decorative",
+      "cn": "装饰性的"
+    }
+  ],
+  "dedicated": [
+    {
+      "type": "动词",
+      "word": "dedicate",
+      "cn": "奉献；致力于"
+    },
+    {
+      "type": "名词",
+      "word": "dedication",
+      "cn": "奉献；投入"
+    }
+  ],
+  "describe": [
+    {
+      "type": "名词",
+      "word": "description",
+      "cn": "描述；描写"
+    }
+  ],
+  "designer": [
+    {
+      "type": "动词",
+      "word": "design",
+      "cn": "设计"
+    },
+    {
+      "type": "名词",
+      "word": "design",
+      "cn": "设计；图案"
+    }
+  ],
+  "difference": [
+    {
+      "type": "动词",
+      "word": "differ",
+      "cn": "不同；有差异"
+    },
+    {
+      "type": "形容词",
+      "word": "different",
+      "cn": "不同的"
+    },
+    {
+      "type": "副词",
+      "word": "differently",
+      "cn": "不同地"
+    }
+  ],
+  "discover": [
+    {
+      "type": "名词",
+      "word": "discovery",
+      "cn": "发现；发觉"
+    }
+  ],
+  "discussion": [
+    {
+      "type": "动词",
+      "word": "discuss",
+      "cn": "讨论；商议"
+    }
+  ],
+  "distribute": [
+    {
+      "type": "名词",
+      "word": "distribution",
+      "cn": "分配；分发；分布"
+    },
+    {
+      "type": "名词",
+      "word": "distributor",
+      "cn": "经销商；分销商"
+    }
+  ],
+  "donation": [
+    {
+      "type": "动词",
+      "word": "donate",
+      "cn": "捐赠；捐献"
+    },
+    {
+      "type": "名词",
+      "word": "donator",
+      "cn": "捐赠者"
+    }
+  ],
+  "education": [
+    {
+      "type": "动词",
+      "word": "educate",
+      "cn": "教育；培养"
+    },
+    {
+      "type": "名词",
+      "word": "educator",
+      "cn": "教育工作者"
+    },
+    {
+      "type": "形容词",
+      "word": "educated",
+      "cn": "受过教育的；有教养的"
+    }
+  ],
+  "employee": [
+    {
+      "type": "动词",
+      "word": "employ",
+      "cn": "雇用；使用"
+    },
+    {
+      "type": "名词",
+      "word": "employer",
+      "cn": "雇主；老板"
+    },
+    {
+      "type": "名词",
+      "word": "employment",
+      "cn": "就业；雇用"
+    }
+  ],
+  "encourage": [
+    {
+      "type": "名词",
+      "word": "encouragement",
+      "cn": "鼓励；激励"
+    },
+    {
+      "type": "形容词",
+      "word": "encouraging",
+      "cn": "令人鼓舞的"
+    }
+  ],
+  "environment": [
+    {
+      "type": "形容词",
+      "word": "environmental",
+      "cn": "环境的"
+    },
+    {
+      "type": "副词",
+      "word": "environmentally",
+      "cn": "环境方面；在环境上"
+    }
+  ],
+  "equality": [
+    {
+      "type": "形容词",
+      "word": "equal",
+      "cn": "平等的；相等的"
+    },
+    {
+      "type": "动词",
+      "word": "equal",
+      "cn": "等于；比得上"
+    },
+    {
+      "type": "副词",
+      "word": "equally",
+      "cn": "平等地；同样地"
+    }
+  ],
+  "excitement": [
+    {
+      "type": "动词",
+      "word": "excite",
+      "cn": "使兴奋；使激动"
+    },
+    {
+      "type": "形容词",
+      "word": "excited",
+      "cn": "兴奋的；激动的"
+    },
+    {
+      "type": "形容词",
+      "word": "exciting",
+      "cn": "令人兴奋的；刺激的"
+    }
+  ],
+  "experience": [
+    {
+      "type": "形容词",
+      "word": "experienced",
+      "cn": "有经验的；熟练的"
+    }
+  ],
+  "explain": [
+    {
+      "type": "名词",
+      "word": "explanation",
+      "cn": "解释；说明"
+    }
+  ],
+  "explosion": [
+    {
+      "type": "动词",
+      "word": "explode",
+      "cn": "爆炸；激增"
+    },
+    {
+      "type": "形容词",
+      "word": "explosive",
+      "cn": "爆炸的；易爆的"
+    }
+  ],
+  "fair": [
+    {
+      "type": "名词",
+      "word": "fairness",
+      "cn": "公平；公正"
+    },
+    {
+      "type": "副词",
+      "word": "fairly",
+      "cn": "公平地；相当地"
+    }
+  ],
+  "government": [
+    {
+      "type": "动词",
+      "word": "govern",
+      "cn": "统治；管理"
+    },
+    {
+      "type": "名词",
+      "word": "governor",
+      "cn": "州长；总督"
+    }
+  ],
+  "imagine": [
+    {
+      "type": "名词",
+      "word": "imagination",
+      "cn": "想象力；想象"
+    },
+    {
+      "type": "形容词",
+      "word": "imaginary",
+      "cn": "想象中的；虚构的"
+    },
+    {
+      "type": "形容词",
+      "word": "imaginative",
+      "cn": "富有想象力的"
+    }
+  ],
+  "impressive": [
+    {
+      "type": "动词",
+      "word": "impress",
+      "cn": "给…留下深刻印象"
+    },
+    {
+      "type": "名词",
+      "word": "impression",
+      "cn": "印象；感想"
+    }
+  ],
+  "inaccessible": [
+    {
+      "type": "名词",
+      "word": "access",
+      "cn": "进入；通道；使用权"
+    },
+    {
+      "type": "形容词",
+      "word": "accessible",
+      "cn": "可进入的；易接近的"
+    }
+  ],
+  "increase": [
+    {
+      "type": "形容词",
+      "word": "increasing",
+      "cn": "渐增的；不断增长的"
+    },
+    {
+      "type": "副词",
+      "word": "increasingly",
+      "cn": "越来越；日益"
+    }
+  ],
+  "industry": [
+    {
+      "type": "形容词",
+      "word": "industrial",
+      "cn": "工业的；产业的"
+    },
+    {
+      "type": "动词",
+      "word": "industrialize",
+      "cn": "使工业化"
+    }
+  ],
+  "infect": [
+    {
+      "type": "名词",
+      "word": "infection",
+      "cn": "感染；传染"
+    },
+    {
+      "type": "形容词",
+      "word": "infectious",
+      "cn": "传染的；有感染力的"
+    }
+  ],
+  "innovative": [
+    {
+      "type": "动词",
+      "word": "innovate",
+      "cn": "创新；革新"
+    },
+    {
+      "type": "名词",
+      "word": "innovation",
+      "cn": "创新；革新"
+    }
+  ],
+  "interact": [
+    {
+      "type": "名词",
+      "word": "interaction",
+      "cn": "互动；相互作用"
+    },
+    {
+      "type": "形容词",
+      "word": "interactive",
+      "cn": "互动的；交互式的"
+    }
+  ],
+  "interest": [
+    {
+      "type": "形容词",
+      "word": "interested",
+      "cn": "感兴趣的"
+    },
+    {
+      "type": "形容词",
+      "word": "interesting",
+      "cn": "有趣的；令人感兴趣的"
+    }
+  ],
+  "invite": [
+    {
+      "type": "名词",
+      "word": "invitation",
+      "cn": "邀请；请柬"
+    }
+  ],
+  "kindness": [
+    {
+      "type": "形容词",
+      "word": "kind",
+      "cn": "友善的；仁慈的"
+    },
+    {
+      "type": "副词",
+      "word": "kindly",
+      "cn": "友善地；亲切地"
+    }
+  ],
+  "knowledge": [
+    {
+      "type": "形容词",
+      "word": "knowledgeable",
+      "cn": "博学的；有见识的"
+    }
+  ],
+  "limited": [
+    {
+      "type": "名词",
+      "word": "limit",
+      "cn": "限制；限度"
+    },
+    {
+      "type": "动词",
+      "word": "limit",
+      "cn": "限制；限定"
+    },
+    {
+      "type": "名词",
+      "word": "limitation",
+      "cn": "局限；限制"
+    },
+    {
+      "type": "形容词",
+      "word": "limitless",
+      "cn": "无限的；无限制的"
+    }
+  ],
+  "lonely": [
+    {
+      "type": "名词",
+      "word": "loneliness",
+      "cn": "孤独；寂寞"
+    }
+  ],
+  "manager": [
+    {
+      "type": "动词",
+      "word": "manage",
+      "cn": "管理；设法做到"
+    },
+    {
+      "type": "名词",
+      "word": "management",
+      "cn": "管理；经营"
+    }
+  ],
+  "market": [
+    {
+      "type": "名词",
+      "word": "marketing",
+      "cn": "营销；销售"
+    }
+  ],
+  "nervous": [
+    {
+      "type": "名词",
+      "word": "nerve",
+      "cn": "神经；勇气"
+    },
+    {
+      "type": "副词",
+      "word": "nervously",
+      "cn": "紧张地；不安地"
+    }
+  ],
+  "offensive": [
+    {
+      "type": "动词",
+      "word": "offend",
+      "cn": "冒犯；得罪"
+    },
+    {
+      "type": "名词",
+      "word": "offence",
+      "cn": "犯罪；冒犯；过错"
+    }
+  ],
+  "peace": [
+    {
+      "type": "形容词",
+      "word": "peaceful",
+      "cn": "和平的；平静的"
+    },
+    {
+      "type": "副词",
+      "word": "peacefully",
+      "cn": "平静地；和平地"
+    }
+  ],
+  "pollution": [
+    {
+      "type": "动词",
+      "word": "pollute",
+      "cn": "污染"
+    },
+    {
+      "type": "形容词",
+      "word": "polluted",
+      "cn": "受污染的"
+    }
+  ],
+  "popularity": [
+    {
+      "type": "形容词",
+      "word": "popular",
+      "cn": "受欢迎的；流行的"
+    },
+    {
+      "type": "副词",
+      "word": "popularly",
+      "cn": "普遍地；流行地"
+    }
+  ],
+  "powerful": [
+    {
+      "type": "名词",
+      "word": "power",
+      "cn": "力量；权力"
+    },
+    {
+      "type": "副词",
+      "word": "powerfully",
+      "cn": "强有力地；深刻地"
+    }
+  ],
+  "preparation": [
+    {
+      "type": "动词",
+      "word": "prepare",
+      "cn": "准备；筹备"
+    },
+    {
+      "type": "形容词",
+      "word": "prepared",
+      "cn": "准备好的；愿意的"
+    }
+  ],
+  "present": [
+    {
+      "type": "名词",
+      "word": "presence",
+      "cn": "出席；在场"
+    },
+    {
+      "type": "名词",
+      "word": "presentation",
+      "cn": "展示；报告；陈述"
+    }
+  ],
+  "produce": [
+    {
+      "type": "名词",
+      "word": "production",
+      "cn": "生产；制造"
+    },
+    {
+      "type": "名词",
+      "word": "product",
+      "cn": "产品；产物"
+    },
+    {
+      "type": "名词",
+      "word": "producer",
+      "cn": "生产商；制片人"
+    },
+    {
+      "type": "形容词",
+      "word": "productive",
+      "cn": "多产的；富有成效的"
+    }
+  ],
+  "protect": [
+    {
+      "type": "名词",
+      "word": "protection",
+      "cn": "保护；防护"
+    },
+    {
+      "type": "形容词",
+      "word": "protective",
+      "cn": "保护的；防护的"
+    }
+  ],
+  "provide": [
+    {
+      "type": "名词",
+      "word": "provision",
+      "cn": "供应；提供；预备"
+    }
+  ],
+  "realize": [
+    {
+      "type": "名词",
+      "word": "realization",
+      "cn": "实现；认识到"
+    }
+  ],
+  "record": [
+    {
+      "type": "名词",
+      "word": "recorder",
+      "cn": "录音机；记录者"
+    },
+    {
+      "type": "名词",
+      "word": "recording",
+      "cn": "录音；录像"
+    }
+  ],
+  "refuse": [
+    {
+      "type": "名词",
+      "word": "refusal",
+      "cn": "拒绝；推却"
+    }
+  ],
+  "relationship": [
+    {
+      "type": "动词",
+      "word": "relate",
+      "cn": "联系；有关联"
+    },
+    {
+      "type": "名词",
+      "word": "relation",
+      "cn": "关系；联系"
+    },
+    {
+      "type": "名词",
+      "word": "relative",
+      "cn": "亲戚；亲属"
+    },
+    {
+      "type": "形容词",
+      "word": "relative",
+      "cn": "相对的；比较的"
+    }
+  ],
+  "remain": [
+    {
+      "type": "形容词",
+      "word": "remaining",
+      "cn": "剩余的；余下的"
+    },
+    {
+      "type": "名词",
+      "word": "remainder",
+      "cn": "剩余物；其余部分"
+    }
+  ],
+  "research": [
+    {
+      "type": "名词",
+      "word": "researcher",
+      "cn": "研究者；调查人员"
+    }
+  ],
+  "response": [
+    {
+      "type": "动词",
+      "word": "respond",
+      "cn": "回应；作出反应"
+    },
+    {
+      "type": "形容词",
+      "word": "responsive",
+      "cn": "反应灵敏的；积极响应的"
+    }
+  ],
+  "revolution": [
+    {
+      "type": "形容词",
+      "word": "revolutionary",
+      "cn": "革命的；重大变革的"
+    },
+    {
+      "type": "名词",
+      "word": "revolutionary",
+      "cn": "革命者；革新者"
+    }
+  ],
+  "scholar": [
+    {
+      "type": "名词",
+      "word": "scholarship",
+      "cn": "奖学金；学识"
+    },
+    {
+      "type": "形容词",
+      "word": "scholarly",
+      "cn": "博学的；学术的"
+    }
+  ],
+  "separate": [
+    {
+      "type": "名词",
+      "word": "separation",
+      "cn": "分离；分开"
+    },
+    {
+      "type": "形容词",
+      "word": "separate",
+      "cn": "分开的；单独的"
+    }
+  ],
+  "similarity": [
+    {
+      "type": "形容词",
+      "word": "similar",
+      "cn": "相似的；类似的"
+    },
+    {
+      "type": "副词",
+      "word": "similarly",
+      "cn": "相似地；同样地"
+    }
+  ],
+  "society": [
+    {
+      "type": "形容词",
+      "word": "social",
+      "cn": "社会的；社交的"
+    },
+    {
+      "type": "副词",
+      "word": "socially",
+      "cn": "社交上；在社会层面"
+    }
+  ],
+  "solve": [
+    {
+      "type": "名词",
+      "word": "solution",
+      "cn": "解决办法；解答"
+    }
+  ],
+  "spiritual": [
+    {
+      "type": "名词",
+      "word": "spirit",
+      "cn": "精神；心灵"
+    },
+    {
+      "type": "副词",
+      "word": "spiritually",
+      "cn": "精神上；心灵上"
+    }
+  ],
+  "suggest": [
+    {
+      "type": "名词",
+      "word": "suggestion",
+      "cn": "建议；提议"
+    }
+  ],
+  "supportive": [
+    {
+      "type": "动词",
+      "word": "support",
+      "cn": "支持；支撑"
+    },
+    {
+      "type": "名词",
+      "word": "support",
+      "cn": "支持；帮助"
+    },
+    {
+      "type": "名词",
+      "word": "supporter",
+      "cn": "支持者；拥护者"
+    }
+  ],
+  "terrified": [
+    {
+      "type": "名词",
+      "word": "terror",
+      "cn": "恐惧；惊恐"
+    },
+    {
+      "type": "动词",
+      "word": "terrify",
+      "cn": "使恐惧；使害怕"
+    },
+    {
+      "type": "形容词",
+      "word": "terrible",
+      "cn": "可怕的；糟糕的"
+    }
+  ],
+  "terrifying": [
+    {
+      "type": "名词",
+      "word": "terror",
+      "cn": "恐惧；惊恐"
+    },
+    {
+      "type": "动词",
+      "word": "terrify",
+      "cn": "使恐惧；使害怕"
+    },
+    {
+      "type": "形容词",
+      "word": "terrified",
+      "cn": "害怕的；恐惧的"
+    }
+  ],
+  "traditional": [
+    {
+      "type": "名词",
+      "word": "tradition",
+      "cn": "传统；惯例"
+    },
+    {
+      "type": "副词",
+      "word": "traditionally",
+      "cn": "传统上；照例"
+    }
+  ],
+  "translate": [
+    {
+      "type": "名词",
+      "word": "translation",
+      "cn": "翻译；译文"
+    },
+    {
+      "type": "名词",
+      "word": "translator",
+      "cn": "翻译者；译员"
+    }
+  ],
+  "uncomfortable": [
+    {
+      "type": "名词",
+      "word": "comfort",
+      "cn": "舒适；安慰"
+    },
+    {
+      "type": "形容词",
+      "word": "comfortable",
+      "cn": "舒适的；自在的"
+    },
+    {
+      "type": "副词",
+      "word": "uncomfortably",
+      "cn": "不安地；局促地"
+    }
+  ],
+  "understanding": [
+    {
+      "type": "动词",
+      "word": "understand",
+      "cn": "理解；懂得"
+    },
+    {
+      "type": "形容词",
+      "word": "understandable",
+      "cn": "可理解的；正常的"
+    },
+    {
+      "type": "形容词",
+      "word": "understanding",
+      "cn": "体谅的；理解的"
+    }
+  ],
+  "wealth": [
+    {
+      "type": "形容词",
+      "word": "wealthy",
+      "cn": "富有的；丰裕的"
+    }
+  ],
+  "warmth": [
+    {
+      "type": "形容词",
+      "word": "warm",
+      "cn": "温暖的；热情的"
+    },
+    {
+      "type": "动词",
+      "word": "warm",
+      "cn": "使温暖；变暖和"
+    },
+    {
+      "type": "副词",
+      "word": "warmly",
+      "cn": "温暖地；热情地"
+    }
+  ],
+  "wonderful": [
+    {
+      "type": "名词",
+      "word": "wonder",
+      "cn": "奇迹；惊奇"
+    },
+    {
+      "type": "动词",
+      "word": "wonder",
+      "cn": "想知道；感到惊奇"
+    },
+    {
+      "type": "副词",
+      "word": "wonderfully",
+      "cn": "极好地；精彩地"
+    }
+  ],
+  "painful": [
+    {
+      "type": "名词",
+      "word": "pain",
+      "cn": "疼痛；痛苦"
+    },
+    {
+      "type": "副词",
+      "word": "painfully",
+      "cn": "痛苦地；费力地"
+    }
+  ],
+  "messy": [
+    {
+      "type": "名词",
+      "word": "mess",
+      "cn": "凌乱；脏乱"
+    }
+  ],
+  "physical": [
+    {
+      "type": "名词",
+      "word": "physics",
+      "cn": "物理；物理学"
+    },
+    {
+      "type": "副词",
+      "word": "physically",
+      "cn": "身体上；体力上"
+    }
+  ],
+  "possibility": [
+    {
+      "type": "形容词",
+      "word": "possible",
+      "cn": "可能的"
+    },
+    {
+      "type": "副词",
+      "word": "possibly",
+      "cn": "可能地；也许"
+    }
+  ],
+  "regulation": [
+    {
+      "type": "动词",
+      "word": "regulate",
+      "cn": "管理；调节；规范"
+    },
+    {
+      "type": "形容词",
+      "word": "regular",
+      "cn": "规则的；定期的"
+    },
+    {
+      "type": "副词",
+      "word": "regularly",
+      "cn": "定期地；有规律地"
+    }
+  ],
+  "sensation": [
+    {
+      "type": "动词",
+      "word": "sense",
+      "cn": "感觉到；察觉"
+    },
+    {
+      "type": "名词",
+      "word": "sense",
+      "cn": "感觉；意识；感官"
+    },
+    {
+      "type": "形容词",
+      "word": "sensitive",
+      "cn": "敏感的；灵敏的"
+    },
+    {
+      "type": "形容词",
+      "word": "sensible",
+      "cn": "明智的；合理的"
+    }
+  ],
+  "symbolism": [
+    {
+      "type": "名词",
+      "word": "symbol",
+      "cn": "象征；符号"
+    },
+    {
+      "type": "形容词",
+      "word": "symbolic",
+      "cn": "象征的；象征性的"
+    },
+    {
+      "type": "动词",
+      "word": "symbolize",
+      "cn": "象征；代表"
+    }
+  ],
+  "tragedy": [
+    {
+      "type": "形容词",
+      "word": "tragic",
+      "cn": "悲剧的；悲惨的"
+    }
+  ],
+  "tourism": [
+    {
+      "type": "名词",
+      "word": "tour",
+      "cn": "旅行；游览"
+    },
+    {
+      "type": "名词",
+      "word": "tourist",
+      "cn": "游客；旅游者"
+    }
+  ],
+  "endangered": [
+    {
+      "type": "名词",
+      "word": "danger",
+      "cn": "危险"
+    },
+    {
+      "type": "形容词",
+      "word": "dangerous",
+      "cn": "危险的"
+    },
+    {
+      "type": "动词",
+      "word": "endanger",
+      "cn": "危及；使遭受危险"
+    }
+  ],
+  "endless": [
+    {
+      "type": "名词",
+      "word": "end",
+      "cn": "尽头；末端"
+    },
+    {
+      "type": "副词",
+      "word": "endlessly",
+      "cn": "无尽地；不断地"
+    }
+  ],
+  "fruitful": [
+    {
+      "type": "名词",
+      "word": "fruit",
+      "cn": "果实；成果"
+    },
+    {
+      "type": "副词",
+      "word": "fruitfully",
+      "cn": "富有成效地；丰饶地"
+    }
+  ],
+  "primary": [
+    {
+      "type": "副词",
+      "word": "primarily",
+      "cn": "主要地；首要地"
+    }
+  ],
+  "agricultural": [
+    {
+      "type": "名词",
+      "word": "agriculture",
+      "cn": "农业；农学"
+    }
+  ],
+  "automatically": [
+    {
+      "type": "形容词",
+      "word": "automatic",
+      "cn": "自动的；无意识的"
+    },
+    {
+      "type": "名词",
+      "word": "automation",
+      "cn": "自动化"
+    }
+  ],
+  "basically": [
+    {
+      "type": "形容词",
+      "word": "basic",
+      "cn": "基本的；基础的"
+    },
+    {
+      "type": "名词",
+      "word": "base",
+      "cn": "基础；底部"
+    }
+  ],
+  "completely": [
+    {
+      "type": "形容词",
+      "word": "complete",
+      "cn": "完全的；完整的"
+    },
+    {
+      "type": "动词",
+      "word": "complete",
+      "cn": "完成；结束"
+    },
+    {
+      "type": "名词",
+      "word": "completion",
+      "cn": "完成；结束"
+    }
+  ],
+  "dramatically": [
+    {
+      "type": "形容词",
+      "word": "dramatic",
+      "cn": "戏剧性的；显著的"
+    },
+    {
+      "type": "名词",
+      "word": "drama",
+      "cn": "戏剧；剧本"
+    }
+  ],
+  "eventually": [
+    {
+      "type": "形容词",
+      "word": "eventual",
+      "cn": "最终的；结果的"
+    },
+    {
+      "type": "名词",
+      "word": "event",
+      "cn": "事件；大事"
+    }
+  ],
+  "gradually": [
+    {
+      "type": "形容词",
+      "word": "gradual",
+      "cn": "逐渐的；渐进的"
+    }
+  ],
+  "immediately": [
+    {
+      "type": "形容词",
+      "word": "immediate",
+      "cn": "立即的；直接的"
+    }
+  ],
+  "patiently": [
+    {
+      "type": "形容词",
+      "word": "patient",
+      "cn": "耐心的"
+    },
+    {
+      "type": "名词",
+      "word": "patient",
+      "cn": "病人"
+    },
+    {
+      "type": "名词",
+      "word": "patience",
+      "cn": "耐心；耐性"
+    }
+  ],
+  "rapidly": [
+    {
+      "type": "形容词",
+      "word": "rapid",
+      "cn": "迅速的；快的"
+    }
+  ],
+  "silently": [
+    {
+      "type": "形容词",
+      "word": "silent",
+      "cn": "沉默的；无声的"
+    },
+    {
+      "type": "名词",
+      "word": "silence",
+      "cn": "沉默；寂静"
+    }
+  ],
+  "temporarily": [
+    {
+      "type": "形容词",
+      "word": "temporary",
+      "cn": "暂时的；临时的"
+    }
+  ],
+  "terribly": [
+    {
+      "type": "形容词",
+      "word": "terrible",
+      "cn": "糟糕的；可怕的"
+    },
+    {
+      "type": "副词",
+      "word": "terribly",
+      "cn": "糟糕地；非常"
+    }
+  ],
+  "undoubtedly": [
+    {
+      "type": "动词",
+      "word": "doubt",
+      "cn": "怀疑；不相信"
+    },
+    {
+      "type": "形容词",
+      "word": "doubtful",
+      "cn": "怀疑的；不确定的"
+    },
+    {
+      "type": "形容词",
+      "word": "undoubted",
+      "cn": "无疑的；确实的"
+    }
+  ],
+  "actively": [
+    {
+      "type": "形容词",
+      "word": "active",
+      "cn": "积极的；活跃的"
+    },
+    {
+      "type": "名词",
+      "word": "activity",
+      "cn": "活动"
+    },
+    {
+      "type": "动词",
+      "word": "activate",
+      "cn": "激活；使活跃"
+    }
+  ],
+  "activity": [
+    {
+      "type": "形容词",
+      "word": "active",
+      "cn": "积极的；活跃的"
+    },
+    {
+      "type": "副词",
+      "word": "actively",
+      "cn": "积极地；主动地"
+    }
+  ],
+  "consumer": [
+    {
+      "type": "动词",
+      "word": "consume",
+      "cn": "消费；消耗"
+    },
+    {
+      "type": "名词",
+      "word": "consumption",
+      "cn": "消费；消耗量"
+    }
+  ],
+  "labor": [
+    {
+      "type": "形容词",
+      "word": "laborious",
+      "cn": "费力的；艰苦的"
+    },
+    {
+      "type": "名词",
+      "word": "laborer",
+      "cn": "劳工；劳动者"
+    }
+  ],
+  "ministry": [
+    {
+      "type": "名词",
+      "word": "minister",
+      "cn": "部长；大臣"
+    }
+  ],
+  "condition": [
+    {
+      "type": "形容词",
+      "word": "conditional",
+      "cn": "有条件的；附带条件的"
+    }
+  ],
+  "inconvenience": [
+    {
+      "type": "形容词",
+      "word": "inconvenient",
+      "cn": "不便的；麻烦的"
+    },
+    {
+      "type": "形容词",
+      "word": "convenient",
+      "cn": "方便的；便利的"
+    },
+    {
+      "type": "名词",
+      "word": "convenience",
+      "cn": "便利；方便"
+    }
+  ],
+  "married": [
+    {
+      "type": "动词",
+      "word": "marry",
+      "cn": "结婚；娶；嫁"
+    },
+    {
+      "type": "名词",
+      "word": "marriage",
+      "cn": "婚姻；结婚"
+    }
+  ],
+  "mistake": [
+    {
+      "type": "形容词",
+      "word": "mistaken",
+      "cn": "错误的；误解的"
+    }
+  ],
+  "plantation": [
+    {
+      "type": "动词",
+      "word": "plant",
+      "cn": "种植；栽种"
+    },
+    {
+      "type": "名词",
+      "word": "plant",
+      "cn": "植物；工厂"
+    }
+  ],
+  "promise": [
+    {
+      "type": "形容词",
+      "word": "promising",
+      "cn": "有前途的；有希望的"
+    }
+  ],
+  "quicken": [
+    {
+      "type": "形容词",
+      "word": "quick",
+      "cn": "快的；迅速的"
+    },
+    {
+      "type": "副词",
+      "word": "quickly",
+      "cn": "快地；迅速地"
+    }
+  ],
+  "receiver": [
+    {
+      "type": "动词",
+      "word": "receive",
+      "cn": "收到；接收"
+    },
+    {
+      "type": "名词",
+      "word": "receipt",
+      "cn": "收据；收到"
+    }
+  ],
+  "recreate": [
+    {
+      "type": "名词",
+      "word": "recreation",
+      "cn": "娱乐；消遣"
+    },
+    {
+      "type": "形容词",
+      "word": "recreational",
+      "cn": "娱乐的；消遣的"
+    }
+  ],
+  "rob": [
+    {
+      "type": "名词",
+      "word": "robbery",
+      "cn": "抢劫；盗窃"
+    },
+    {
+      "type": "名词",
+      "word": "robber",
+      "cn": "强盗；抢劫者"
+    }
+  ],
+  "rude": [
+    {
+      "type": "副词",
+      "word": "rudely",
+      "cn": "粗鲁地；无礼地"
+    }
+  ],
+  "sales": [
+    {
+      "type": "动词",
+      "word": "sell",
+      "cn": "卖；出售"
+    },
+    {
+      "type": "名词",
+      "word": "sale",
+      "cn": "销售；出售"
+    }
+  ],
+  "season": [
+    {
+      "type": "形容词",
+      "word": "seasonal",
+      "cn": "季节的；季节性的"
+    }
+  ],
+  "storm": [
+    {
+      "type": "形容词",
+      "word": "stormy",
+      "cn": "多风暴的；激烈的"
+    }
+  ],
+  "sweaty": [
+    {
+      "type": "名词",
+      "word": "sweat",
+      "cn": "汗水"
+    },
+    {
+      "type": "动词",
+      "word": "sweat",
+      "cn": "出汗；流汗"
+    }
+  ],
+  "tighten": [
+    {
+      "type": "形容词",
+      "word": "tight",
+      "cn": "紧的；牢固的"
+    },
+    {
+      "type": "副词",
+      "word": "tightly",
+      "cn": "紧紧地；牢固地"
+    }
+  ],
+  "thriller": [
+    {
+      "type": "名词",
+      "word": "thrill",
+      "cn": "激动；紧张感"
+    },
+    {
+      "type": "形容词",
+      "word": "thrilled",
+      "cn": "激动的；狂喜的"
+    },
+    {
+      "type": "形容词",
+      "word": "thrilling",
+      "cn": "惊险的；扣人心弦的"
+    }
+  ],
+  "undergraduate": [
+    {
+      "type": "名词",
+      "word": "graduate",
+      "cn": "毕业生；研究生"
+    },
+    {
+      "type": "动词",
+      "word": "graduate",
+      "cn": "毕业；授予学位"
+    },
+    {
+      "type": "名词",
+      "word": "graduation",
+      "cn": "毕业；毕业典礼"
+    }
+  ],
+  "unnamed": [
+    {
+      "type": "动词",
+      "word": "name",
+      "cn": "命名；取名"
+    },
+    {
+      "type": "形容词",
+      "word": "named",
+      "cn": "有名的；指定的"
+    }
+  ],
+  "usable": [
+    {
+      "type": "动词",
+      "word": "use",
+      "cn": "使用；利用"
+    },
+    {
+      "type": "名词",
+      "word": "use",
+      "cn": "用途；使用"
+    },
+    {
+      "type": "形容词",
+      "word": "useful",
+      "cn": "有用的；有益的"
+    },
+    {
+      "type": "形容词",
+      "word": "useless",
+      "cn": "无用的；无效的"
+    }
+  ],
+  "violinist": [
+    {
+      "type": "名词",
+      "word": "violin",
+      "cn": "小提琴"
+    }
+  ],
+  "ill": [
+    {
+      "type": "名词",
+      "word": "illness",
+      "cn": "疾病"
+    }
+  ],
+  "free": [
+    {
+      "type": "名词",
+      "word": "freedom",
+      "cn": "自由；自主"
+    },
+    {
+      "type": "副词",
+      "word": "freely",
+      "cn": "自由地；免费地"
+    }
+  ],
+  "frozen": [
+    {
+      "type": "动词",
+      "word": "freeze",
+      "cn": "结冰；冻结"
+    },
+    {
+      "type": "形容词",
+      "word": "freezing",
+      "cn": "极冷的；冰冻的"
+    }
+  ],
+  "guide": [
+    {
+      "type": "名词",
+      "word": "guidance",
+      "cn": "指导；引导"
+    }
+  ],
+  "cheer": [
+    {
+      "type": "形容词",
+      "word": "cheerful",
+      "cn": "快乐的；兴高采烈的"
+    },
+    {
+      "type": "副词",
+      "word": "cheerfully",
+      "cn": "高兴地；欢快地"
+    }
+  ],
+  "coastal": [
+    {
+      "type": "名词",
+      "word": "coast",
+      "cn": "海岸；海滨"
+    }
+  ],
+  "disagree": [
+    {
+      "type": "动词",
+      "word": "agree",
+      "cn": "同意；赞成"
+    },
+    {
+      "type": "名词",
+      "word": "agreement",
+      "cn": "协议；同意"
+    }
+  ],
+  "distinguished": [
+    {
+      "type": "动词",
+      "word": "distinguish",
+      "cn": "区分；辨别；使杰出"
+    },
+    {
+      "type": "名词",
+      "word": "distinction",
+      "cn": "区别；卓越"
+    }
+  ],
+  "electrical": [
+    {
+      "type": "名词",
+      "word": "electricity",
+      "cn": "电；电力"
+    },
+    {
+      "type": "形容词",
+      "word": "electric",
+      "cn": "电的；电动的"
+    }
+  ],
+  "fingertip": [
+    {
+      "type": "名词",
+      "word": "finger",
+      "cn": "手指"
+    }
+  ],
+  "futuristic": [
+    {
+      "type": "名词",
+      "word": "future",
+      "cn": "未来；将来"
+    },
+    {
+      "type": "形容词",
+      "word": "future",
+      "cn": "未来的；将来的"
+    }
+  ],
+  "grower": [
+    {
+      "type": "动词",
+      "word": "grow",
+      "cn": "生长；种植"
+    },
+    {
+      "type": "名词",
+      "word": "growth",
+      "cn": "生长；增长"
+    }
+  ],
+  "hatchery": [
+    {
+      "type": "动词",
+      "word": "hatch",
+      "cn": "孵化；孵出"
+    }
+  ],
+  "imagery": [
+    {
+      "type": "名词",
+      "word": "image",
+      "cn": "图像；形象"
+    },
+    {
+      "type": "动词",
+      "word": "imagine",
+      "cn": "想象；设想"
+    }
+  ],
+  "international": [
+    {
+      "type": "名词",
+      "word": "nation",
+      "cn": "国家；民族"
+    },
+    {
+      "type": "形容词",
+      "word": "national",
+      "cn": "国家的；全国性的"
+    }
+  ],
+  "multicultural": [
+    {
+      "type": "名词",
+      "word": "culture",
+      "cn": "文化"
+    },
+    {
+      "type": "形容词",
+      "word": "cultural",
+      "cn": "文化的"
+    }
+  ],
+  "paralyze": [
+    {
+      "type": "名词",
+      "word": "paralysis",
+      "cn": "瘫痪；麻痹"
+    },
+    {
+      "type": "形容词",
+      "word": "paralyzed",
+      "cn": "瘫痪的；惊呆的"
+    }
+  ],
+  "perfect": [
+    {
+      "type": "名词",
+      "word": "perfection",
+      "cn": "完美；完善"
+    },
+    {
+      "type": "副词",
+      "word": "perfectly",
+      "cn": "完美地；完全地"
+    }
+  ],
+  "philosopher": [
+    {
+      "type": "名词",
+      "word": "philosophy",
+      "cn": "哲学；人生观"
+    },
+    {
+      "type": "形容词",
+      "word": "philosophical",
+      "cn": "哲学的；达观的"
+    }
+  ],
+  "philosophical": [
+    {
+      "type": "名词",
+      "word": "philosophy",
+      "cn": "哲学；人生观"
+    },
+    {
+      "type": "名词",
+      "word": "philosopher",
+      "cn": "哲学家；哲人"
+    }
+  ],
+  "populated": [
+    {
+      "type": "动词",
+      "word": "populate",
+      "cn": "居住于；构成人口"
+    },
+    {
+      "type": "形容词",
+      "word": "populous",
+      "cn": "人口稠密的"
+    }
+  ],
+  "population": [
+    {
+      "type": "动词",
+      "word": "populate",
+      "cn": "居住于；构成人口"
+    }
+  ],
+  "practice": [
+    {
+      "type": "形容词",
+      "word": "practical",
+      "cn": "实际的；实用的"
+    },
+    {
+      "type": "副词",
+      "word": "practically",
+      "cn": "实际上；几乎"
+    }
+  ],
+  "pride": [
+    {
+      "type": "形容词",
+      "word": "proud",
+      "cn": "自豪的；骄傲的"
+    },
+    {
+      "type": "副词",
+      "word": "proudly",
+      "cn": "自豪地；骄傲地"
+    }
+  ],
+  "problematic": [
+    {
+      "type": "名词",
+      "word": "problem",
+      "cn": "问题；难题"
+    }
+  ],
+  "subject": [
+    {
+      "type": "形容词",
+      "word": "subjective",
+      "cn": "主观的；个人的"
+    }
+  ],
+  "subtle": [
+    {
+      "type": "副词",
+      "word": "subtly",
+      "cn": "微妙地；巧妙地"
+    }
+  ],
+  "taste": [
+    {
+      "type": "形容词",
+      "word": "tasty",
+      "cn": "美味的；可口的"
+    },
+    {
+      "type": "名词",
+      "word": "taste",
+      "cn": "味道；味觉"
+    }
+  ],
+  "therapeutic": [
+    {
+      "type": "名词",
+      "word": "therapy",
+      "cn": "治疗；疗法"
+    },
+    {
+      "type": "名词",
+      "word": "therapist",
+      "cn": "治疗师；理疗师"
+    }
+  ],
+  "waste": [
+    {
+      "type": "形容词",
+      "word": "wasteful",
+      "cn": "浪费的；挥霍的"
+    },
+    {
+      "type": "副词",
+      "word": "wastefully",
+      "cn": "浪费地；挥霍地"
+    }
   ]
 }
