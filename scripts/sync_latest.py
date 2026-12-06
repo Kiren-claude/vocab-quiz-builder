@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Rebuild the quiz template from the published AI word-test app."""
+"""Rebuild the quiz template and refresh skill metadata from the published app."""
 from pathlib import Path
 from urllib.request import Request, urlopen
 
@@ -58,3 +58,17 @@ if "/*WORD_DATA_PLACEHOLDER*/" not in html or "/*CLOZE_DATA_PLACEHOLDER*/" not i
 OUT.parent.mkdir(parents=True, exist_ok=True)
 OUT.write_text(html, encoding="utf-8")
 print(f"wrote {OUT} ({OUT.stat().st_size} bytes)")
+
+skill_path = ROOT / "SKILL.md"
+skill = skill_path.read_text(encoding="utf-8")
+if "display_name:" not in skill:
+    skill = skill.replace("name: vocab-quiz-builder\n", "name: vocab-quiz-builder\ndisplay_name: 单词测试\n", 1)
+skill = skill.replace("# Vocab Quiz Builder", "# 单词测试", 1)
+if "支持 AI 出题" not in skill:
+    skill = skill.replace("支持七种题型", "支持 AI 出题与七种题型", 1)
+if "**AI 出题**" not in skill:
+    marker = "### 测试核心"
+    bullet = "- **AI 出题**：右下角「⚡ AI 出题」默认关闭；可接硅基流动、智谱、百度千帆、本地模拟或自定义 OpenAI 兼容接口。API Key 只存本机浏览器，答题时按钮自动隐藏。\n\n"
+    skill = skill.replace(marker, bullet + marker, 1)
+skill_path.write_text(skill, encoding="utf-8")
+print(f"updated {skill_path}")
